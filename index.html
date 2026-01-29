@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .menu .right {
+            text-align: right;
+            position: absolute;
+            right: 0;
+            top: 0;
+        }
+        .menu, .poisk_cover {
+            position: relative;
+            width: 1200px;
+            margin: 0 auto;
+            max-width: 100%;
+        }
+        .menu a{
+            text-decoration: none;
+            color: #999;
+            display: inline-block;
+            padding-left: 30px;
+        }
+        .menu .left a{
+            margin-right: 20px;
+        }
+        .menu .right a, .poisk .right a{
+            margin-left: 20px;
+        }
+        .menu .gorod {
+            background: url(./img/svg/metka.svg) 0 2px no-repeat;
+        }
+        .menu .dostavka {
+            background: url(./img/svg/Shipping.svg) 0 2px no-repeat;
+        }
+        .menu .adress {
+            background: url(./img/svg/adress.svg) 0 2px no-repeat;
+        }
+        .menu .mail {
+            background: url(./img/svg/Communication.svg) 0 2px no-repeat;
+        }
+        .menu .phone {
+            background: url(./img/svg/Device.svg) 0 2px no-repeat;
+        }
+        .menu_cover {
+            border-bottom: 1px solid #bbb;
+            padding: 15px 0;
+            margin-bottom: 20px;
+        }
+        .menu .info {
+            position: relative;
+            top: 4px;
+            cursor: pointer;
+        }
+        .poisk .favorite {
+            background: url(./img/svg/fav.svg) 0 2px no-repeat;
+        }
+        .poisk .login {
+            background: url(./img/svg/login.svg) 0 2px no-repeat;
+        }
+        .poisk .bucket {
+            background: url(./img/svg/shop.svg) 0 2px no-repeat;
+        }
+        .poisk input[type=text] {
+            padding: 10px 15px;
+            border: 1px solid #DFE0E1;
+            border-right: none;
+            border-radius: 5px 0 0 5px;
+            width: 450px;
+        }
+        .poisk input[type=submit] {
+            display: none;
+        }
+        .poisk a {
+            text-decoration: none;
+            display: inline-block;
+            padding-left: 30px;
+            color: #1C294D;
+        }
+        .poisk {
+            padding-left: 75px;
+        }
+        .logo {
+            position: absolute;
+            left: 0;
+            top: 0;            
+        }
+        .poisk .submit {
+            background: url(./img/svg/poisk.svg) 17px 9px no-repeat;
+            position: relative;
+            left: -5px;
+            top: 2px;
+            background-color: #FF7A00;
+            display: inline-block;
+            color: white;
+            padding: 8px 15px 8px 40px;
+            border-radius: 0 5px 5px 0;
+        }
+        .bucket {
+            position: relative;
+        }
+        .bucket span {
+            width: 15px;
+            height: 15px;
+            display: inline-block;
+            border-radius: 50%;
+            background-color: #FF7A00;
+            color: white;
+            font-size: 9px;
+            position: absolute;
+            left: 13px;
+            top: -5px;
+            text-align: center;
+            line-height: 15px;
+        }
+        .poisk .right {
+            text-align: right;
+            position: absolute;
+            right: 0;
+            top: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="menu_cover">
+        <div class="menu">
+            <div class="left">
+                <a href="" class="gorod">Москва</a>
+                <a href="" class="dostavka">Доставка и оплата</a>
+                <a href="" class="adress">Адрес и часы работы</a>
+            </div>
+            <div class="right">
+                <a href="" class="mail">market@estatut.ru</a>
+                <a href="" class="phone">8 (968) 660-65-50</a>
+                <img src="./img/svg/Interface.svg" class="info">
+            </div>
+        </div>
+    </div>
+    <div class="poisk_cover">
+        <div class="poisk">
+            <div class="left">
+                <img src="./img/svg/logo.svg" class="logo">
+                <form>
+                    <input type="text" placeholder="Автор, название, ISBN">
+                    <span class="submit">Искать</span>
+                    <input type="submit">
+                </form>
+            </div>
+            <div class="right">
+                <a href="" class="favorite">Отложено</a>
+                <a href="" class="login">Войти</a>
+                <a href="" class="bucket">Корзина<span>10</span></a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
